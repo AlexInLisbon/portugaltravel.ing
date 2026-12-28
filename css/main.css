@@ -193,6 +193,9 @@
 .seo-text__par:last-child {
 	margin-bottom: 0;
 }
+.seo-text__link {
+	text-decoration: underline;
+}
 /* seo-block adaptive mobile version start */
 @media (max-width: 767px) {
     .seo-block {
